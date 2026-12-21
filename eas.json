@@ -1,0 +1,17 @@
+{
+  "cli": {
+    "version": ">= 16.0.0"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "environment": "preview",
+      "env": {
+        "EXPO_PUBLIC_API_BASE_URL": "https://micro.ironcloude.co.in/api"
+      },
+      "android": {
+        "buildType": "apk"
+      }
+    }
+  }
+}
